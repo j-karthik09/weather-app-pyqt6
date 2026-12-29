@@ -1,4 +1,5 @@
 # Weather App
+![Weather App](screenshot.png)
 
 A desktop weather application built with Python and PyQt6 that fetches live weather data using the OpenWeather API.
 
